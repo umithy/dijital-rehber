@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>Yönlendiriliyor... | Dijital Güvenlik Rehberi</title>
+  <script>
+    (function () {
+      var BASE_PATH = '/dijital-rehber/';
+      var raw = location.pathname;
+      if (BASE_PATH !== '/' && raw.indexOf(BASE_PATH) === 0) {
+        raw = raw.slice(BASE_PATH.length);
+      }
+      var slug = raw.replace(/^\/+|\/+$/g, '');
+      location.replace(BASE_PATH + '#/' + (slug || 'ana-sayfa'));
+    })();
+  </script>
+</head>
+<body>
+  <p>Yönlendiriliyor... <a href="/dijital-rehber/#/ana-sayfa">Ana sayfaya git</a></p>
+</body>
+</html>
