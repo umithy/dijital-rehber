@@ -3339,12 +3339,12 @@
       'gizlilik': () => `${pageHead('Gizlilik politikası', 'Platformun çalışma biçimi, kişisel veri işleyip işlemediği ve kullanıcı gizliliğine yaklaşımı.', ['Gizlilik'])}
         ${section('1. Üyelik ve yerleşik form verisi toplanmaz', '<p>Dijital Güvenlik Rehberi’ni kullanmak için hesap açmanız, giriş yapmanız veya ad, telefon, e-posta gibi kişisel bilgilerinizi girmeniz gerekmez. Site içinde izleme pikseli, davranışsal analiz veya üçüncü taraf reklam kodu yer almaz.</p>')}
         ${section('2. Arama ve kontrol listeleri yalnızca tarayıcı içinde çalışır', '<p>Site içi arama kutusuna yazdığınız kelimeler ve rehber sayfalarında işaretlediğiniz kontrol kutucukları herhangi bir sunucuya veya üçüncü tarafa gönderilmez; yalnızca o an açık olan tarayıcı oturumunda çalışır ve sayfa değiştiğinde sıfırlanır.</p>')}
-        ${section('3. Yerel tarayıcı tercihi ve barındırma kayıtları', '<p>Yalnızca açık/koyu tema seçiminizi hatırlamak için tarayıcınızın yerel depolama alanında (localStorage) teknik bir tercih bilgisi tutulur. Site GitHub Pages üzerinden yayınlandığında barındırma altyapısı (GitHub) standart ağ erişim ve güvenlik kayıtları tutabilir.</p>')}
+        ${section('3. Yerel tarayıcı tercihleri ve barındırma kayıtları', '<p>Yalnızca açık/koyu tema ve yazı boyutu (büyütme/küçültme) seçimlerinizi hatırlamak için tarayıcınızın yerel depolama alanında (localStorage) teknik tercih bilgileri tutulur. Site GitHub Pages üzerinden yayınlandığında barındırma altyapısı (GitHub) standart ağ erişim ve güvenlik kayıtları tutabilir.</p>')}
         ${section('4. İletişim kanalları (GitHub ve Google Form)', '<p>Görüş veya hata bildirimi için GitHub Issues ya da haricî Google Form bağlantısını kullanmanız hâlinde, paylaştığınız bilgiler ilgili hizmetin (GitHub veya Google) kendi gizlilik ve kullanım şartlarına tabi olarak işlenir. Bu kanallardan kişisel veri veya gizli bilgi paylaşmamanız önerilir.</p>')}`,
 
       'cerezler': () => `${pageHead('Çerez (Cookie) politikası', 'Platformda çerez ve tarayıcı yerel depolama teknolojilerinin kullanımı hakkında açık bilgilendirme.', ['Çerezler'])}
         ${section('1. Mevcut durum', '<p>Dijital Güvenlik Rehberi’nde reklam, pazarlama, profilleme veya üçüncü taraf analitik çerezi kullanılmamaktadır.</p>')}
-        ${section('2. Tema tercihi için yerel depolama', '<p>Kullanıcı arayüzünde seçtiğiniz koyu veya açık temayı sonraki ziyaretinizde hatırlamak amacıyla tarayıcınızın yerel depolama (localStorage) alanında yalnızca <code>dgr-theme</code> adlı teknik bir değer saklanır. Bu değer kimliğinizi belirlemez ve dış sunuculara aktarılmaz.</p>')}
+        ${section('2. Tema ve yazı boyutu tercihi için yerel depolama', '<p>Kullanıcı arayüzünde seçtiğiniz koyu/açık temayı ve yazı boyutu ayarını sonraki ziyaretinizde hatırlamak amacıyla tarayıcınızın yerel depolama (localStorage) alanında yalnızca <code>dgr-theme</code> ve <code>dgr-font-delta</code> adlı teknik değerler saklanır. Bu değerler kimliğinizi belirlemez ve dış sunuculara aktarılmaz.</p>')}
         ${section('3. Dış bağlantılar', '<p>Sitedeki bağlantılar üzerinden gittiğiniz kamu kurumu, banka, operatör, GitHub veya Google Form sayfaları kendi çerez ve gizlilik politikalarına tabidir.</p>')}`,
 
       'sorumluluk': () => `${pageHead('Sorumluluk sınırları', 'Bilgilendirme içeriklerinin hukuki, teknik ve operasyonel sınırlarına ilişkin açık bildirim.', ['Sorumluluk sınırları'])}
@@ -3545,7 +3545,7 @@
       ['İletişim','Kırık bağlantı bildirimi, kaynak önerisi ve geri bildirim kanalları.','iletisim','iletişim öneri bildirim kırık link github form'],
       ['Kullanım koşulları','Platformun kullanım kapsamı, kuralları ve dış bağlantı sorumluluğu.','kullanim','kullanım koşulları lisans açık kaynak'],
       ['Gizlilik politikası','Kişisel veri toplanmaması, yerel arama ve barındırma kayıtları.','gizlilik','gizlilik politikası kişisel veri log'],
-      ['Çerez (Cookie) politikası','Reklam/izleme çerezi bulunmaması ve tema tercihi (dgr-theme).','cerezler','çerez cookie localstorage dgr-theme'],
+      ['Çerez (Cookie) politikası','Reklam/izleme çerezi bulunmaması ile tema ve yazı boyutu tercihleri (dgr-theme, dgr-font-delta).','cerezler','çerez cookie localstorage dgr-theme dgr-font-delta yazı boyutu'],
       ['Sorumluluk sınırları','Teknik garanti veya hukuki danışmanlık sunulmamasına ilişkin bildirim.','sorumluluk','sorumluluk sınırları hukuki görüş garanti'],
       ['Kaynak ve doğruluk politikası','Kaynak öncelik sırası, erişilebilirlik ve düzeltme süreci.','kaynak-politikasi','kaynak politikası doğruluk güncelleme']
     ];
