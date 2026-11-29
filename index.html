@@ -1195,21 +1195,21 @@
           'İnternet alışverişlerinde ana kredi/banka kartım yerine düşük limitli veya tek kullanımlık sanal kart kullanıyorum.',
           'Banka kartlarım için yurt dışı, temassız ve internet alışveriş limitlerini yalnızca ihtiyacım kadar açık tutuyorum.',
           'Bankamın anlık harcama ve giriş bildirimleri (SMS veya uygulama bildirimi) açık.',
-          'İlk kez alışveriş yapacağım sitelerin Ticaret Bakanlığı ETBİS (eticaret.gov.tr) kaydını, unvanını ve MERSİS/iletişim bilgilerini kontrol ediyorum.',
+          'İlk kez alışveriş yapacağım sitelerin Ticaret Bakanlığı ETBİS (etbis.ticaret.gov.tr) kaydını, unvanını ve MERSİS/iletişim bilgilerini kontrol ediyorum.',
           'Tarayıcıya veya her alışveriş sitesine kart bilgilerimi otomatik kaydetmiyorum.',
           'Sosyal medya ilanlarında “kapora gönder, hemen kargolayayım” veya “kargo ücreti için şu linkten kart bilgisi gir” taleplerini kesinlikle reddediyorum.',
           'Aylık banka ekstrelerimde tanımadığım küçük çekimleri ve unuttuğum otomatik abonelikleri kontrol ediyorum.'
         ],
         steps:[
           ['Sanal kart ve işlem limitlerini düzenleyin.','Bankanızın mobil uygulamasından bir sanal kart oluşturun; internet alışverişi yapacağınız tutar kadar limit tanımlayıp işlem sonrası limiti sıfırlayın. Ana kartınızın internet ve yurt dışı harcamasını gerekmediği zamanlarda kapalı tutun.'],
-          ['Alışveriş sitesini ETBİS üzerinden sorgulayın.','Özellikle sosyal medya reklamında gördüğünüz ve aşırı indirim sunan bir siteden alışveriş yapmadan önce tarayıcıya eticaret.gov.tr adresini kendiniz yazın. Site alan adını ETBİS’te sorgulayıp ticaret unvanı ile sitenin “Hakkımızda / İletişim” bilgilerini karşılaştırın (sitedeki logo veya karekodun tek başına sahte olabileceğini unutmayın).'],
+          ['Alışveriş sitesini ETBİS üzerinden sorgulayın.','Özellikle sosyal medya reklamında gördüğünüz ve aşırı indirim sunan bir siteden alışveriş yapmadan önce tarayıcıya etbis.ticaret.gov.tr adresini kendiniz yazın. Site alan adını ETBİS’te sorgulayıp ticaret unvanı ile sitenin “Hakkımızda / İletişim” bilgilerini karşılaştırın (sitedeki logo veya karekodun tek başına sahte olabileceğini unutmayın).'],
           ['Ödeme ekranında 3D Secure tutarını okuyun.','Gelen 3D Secure onay SMS’inde yalnızca kodu değil, işlem tutarını ve iş yeri adını da kontrol edin. Farklı bir firma adı veya daha yüksek bir tutar yazıyorsa kodu kesinlikle girmeyin.'],
           ['İkinci el ve IBAN transfer tuzaklarından kaçının.','İkinci el satış sitelerinde mesajlaşmayı platform içinden sürdürün; WhatsApp’a çekip sahte “ödeme alındı” linki gönderen kişilere inanmayın. Tanımadığınız kişilere IBAN ile kapora göndermeyin; kendisini banka veya polis diye tanıtan kişilerin “güvenli hesaba aktarın” taleplerine uymayın.'],
           ['Ekstre ve abonelik denetimi yapın.','Her ay hesap hareketlerinizi inceleyin. Küçük tutarlı bile olsa tanımadığınız bir çekim görürseniz hemen bankanızla iletişime geçip kartı yenileyin ve harcama itirazı (chargeback) başlatın.']
         ],
         expert:'Yetkisiz bir işlem, kart bilgisi sızıntısı veya dolandırıcılık şüphesi durumunda saniyeler önemlidir: derhal bankanızın resmî çağrı merkezini arayarak kart ve dijital kanalları kapattırın; ardından harcama itirazı ve adli mercilere başvuru süreçlerini izleyin.',
         sources:[
-          ['https://www.eticaret.gov.tr/','ETBİS – Ticaret Bakanlığı','Kayıtlı e-ticaret sitelerini sorgulama ve işletme doğrulama'],
+          ['https://etbis.ticaret.gov.tr/','ETBİS – Ticaret Bakanlığı','Kayıtlı e-ticaret sitelerini sorgulama ve işletme doğrulama'],
           ['https://www.tbb.org.tr/','Türkiye Bankalar Birliği','Elektronik bankacılık ve dolandırıcılıktan korunma rehberleri'],
           ['https://www.bddk.org.tr/','BDDK','Finansal tüketici güvenliği ve şikâyet kanalları'],
           ['https://www.siberay.com/','EGM SİBERAY','Sahte alışveriş siteleri ve IBAN dolandırıcılığı uyarıları']
@@ -1446,7 +1446,7 @@
         checks:[
           'Kart bilgilerini kendi sunucumda saklamak yerine lisanslı ödeme kuruluşu (sanal POS) altyapısı ve barındırılan ödeme formu kullanıyorum.',
           'E-ticaret admin paneli, pazaryeri satıcı hesapları ve alan adı hesabında MFA açık.',
-          'ETBİS (eticaret.gov.tr) kaydım ve sitedeki işletme/iletişim bilgilerim güncel.',
+          'ETBİS (etbis.ticaret.gov.tr) kaydım ve sitedeki işletme/iletişim bilgilerim güncel.',
           'E-ticaret yazılımı, tema ve ödeme/kargo eklentileri düzenli güncelleniyor; kullanılmayan eklentiler kaldırılmış.',
           'Müşterilere giden sipariş e-postaları için alan adı doğrulaması (SPF/DKIM/DMARC) yapılandırılmış.',
           'Kargo, ERP ve çağrı merkezi entegrasyonlarında yalnızca gerekli sipariş verisi paylaşılıyor.'
@@ -1458,7 +1458,7 @@
         ],
         expert:'E-ticaret sitesinde şüpheli kod değişikliği, ödeme yönlendirmesi veya müşteri verisi sızıntısı şüphesi varsa siteyi güvenli moda alıp olay müdahale ve KVKK değerlendirmesi başlatın.',
         sources:[
-          ['https://www.eticaret.gov.tr/','ETBİS – Ticaret Bakanlığı','Elektronik ticaret kayıt ve doğrulama sistemi'],
+          ['https://etbis.ticaret.gov.tr/','ETBİS – Ticaret Bakanlığı','Elektronik ticaret kayıt ve doğrulama sistemi'],
           ['https://www.pcisecuritystandards.org/','PCI Security Standards Council','E-ticaret ödeme güvenliği standartları'],
           ['https://www.kvkk.gov.tr/','KVKK','E-ticaret ve müşteri verileri kararları'],
           ['https://www.usom.gov.tr/','USOM','Taklit e-ticaret ve oltalama siteleri için bildirim']
@@ -1640,7 +1640,7 @@
         ],
         expert:'Sürekli taciz, tehdit, şantaj, deepfake/özel görüntü tehdidi veya marka taklidiyle dolandırıcılık varsa vakit kaybetmeden Cumhuriyet Başsavcılığına başvurun ve hukuk uzmanından destek alın.',
         sources:[
-          ['https://ihbar.egm.gov.tr/','EGM Online İhbar','Tehdit, şantaj ve siber suç ihbar bilgilendirmeleri'],
+          ['https://ihbar.ng112.gov.tr/','EGM Online İhbar','Tehdit, şantaj ve siber suç ihbar bilgilendirmeleri'],
           ['https://www.usom.gov.tr/ihbar','USOM İhbar','Kurum ve marka taklidi yapan sahte siteleri bildirme'],
           ['https://www.kvkk.gov.tr/','KVKK','Kişisel verilerin ve fotoğraf/görüntülerin izinsiz kullanımı'],
           ['https://www.turkpatent.gov.tr/','TÜRKPATENT','Tescilli marka hakları ve koruma bilgilendirmeleri'],
@@ -1672,7 +1672,7 @@
           ['https://www.usom.gov.tr/ihbar','USOM İhbar','Siber olay, zafiyet ve zararlı altyapı bildirimleri'],
           ['https://www.kvkk.gov.tr/','KVKK','Veri sorumluları için 72 saatlik Veri İhlali Bildirim sistemi'],
           ['https://www.nomoreransom.org/tr/index.html','No More Ransom','Fidye yazılımı inceleme ve ücretsiz deşifre kaynakları'],
-          ['https://ihbar.egm.gov.tr/','EGM Online İhbar','Kurumsal siber saldırılar için adli başvuru yönlendirmesi']
+          ['https://ihbar.ng112.gov.tr/EGM Online İhbar','Kurumsal siber saldırılar için adli başvuru yönlendirmesi']
         ]
       }),
 
@@ -1698,7 +1698,7 @@
         sources:[
           ['https://www.ihbarweb.org.tr/','BTK İhbar Web','5651 sayılı Kanun kapsamındaki zararlı içerik bildirimleri'],
           ['https://www.kvkk.gov.tr/','KVKK','Kişisel verilerin ve görüntülerin izinsiz paylaşılmasına ilişkin kararlar'],
-          ['https://www.telifhaklari.gov.tr/','Kültür ve Turizm Bakanlığı – Telif Hakları','5846 sayılı Kanun ve telif hakları bilgilendirmeleri'],
+          ['https://telifhaklari.ktb.gov.tr/','Kültür ve Turizm Bakanlığı – Telif Hakları','5846 sayılı Kanun ve telif hakları bilgilendirmeleri'],
           ['https://www.mevzuat.gov.tr/','Mevzuat Bilgi Sistemi','5651 sayılı Kanun ve Türk Ceza Kanunu ilgili maddeleri'],
           ['https://support.google.com/websearch/?hl=tr','Google Arama Yardım','Kişisel bilgilerin ve rıza dışı görsellerin arama sonuçlarından kaldırılması']
         ]
@@ -1724,7 +1724,7 @@
         ],
         expert:'Çocuğa yönelik her türlü tehdit, şantaj, taciz veya istismar şüphesinde vakit kaybetmeden 112 / kolluk birimlerine, Cumhuriyet Başsavcılığına ve psikolojik/sosyal destek için ALO 183 ile okul rehberlik/uzman psikolog desteğine başvurun.',
         sources:[
-          ['https://ihbar.egm.gov.tr/','EGM Online İhbar (Acil: 112)','Çocuğa yönelik çevrimiçi suçlar ve acil kolluk başvurusu'],
+          ['https://ihbar.ng112.gov.tr/','EGM Online İhbar (Acil: 112)','Çocuğa yönelik çevrimiçi suçlar ve acil kolluk başvurusu'],
           ['https://www.ihbarweb.org.tr/','BTK İhbar Web','Çocukların istismarı ve zararlı internet içeriklerinin ihbarı'],
           ['https://www.aile.gov.tr/','Aile ve Sosyal Hizmetler Bakanlığı (ALO 183)','Çocuk ve aile destek, danışma ve ihbar hattı'],
           ['https://www.guvenlinet.org.tr/','BTK Güvenli İnternet Hizmeti','Çocuk ve Aile profili ile koruma sağlama'],
@@ -1854,7 +1854,7 @@
         ],
         expert:'Adınıza, markanıza veya ses/görüntünüze yönelik ticari taklit, şantaj veya haksız telif istismarı varsa kanıtları silmeden platform bildirimlerinin yanında fikri mülkiyet ve bilişim hukuku uzmanından destek alın.',
         sources:[
-          ['https://www.telifhaklari.gov.tr/','T.C. Kültür ve Turizm Bakanlığı – Telif Hakları','Telif hakları mevzuatı ve bilgilendirmeler'],
+          ['https://telifhaklari.ktb.gov.tr/','T.C. Kültür ve Turizm Bakanlığı – Telif Hakları','Telif hakları mevzuatı ve bilgilendirmeler'],
           ['https://www.turkpatent.gov.tr/','TÜRKPATENT','Marka ve tasarım tescili bilgilendirmeleri'],
           ['https://support.google.com/youtube/?hl=tr','YouTube Yardım Merkezi','Telif hakkı, hak talebine itiraz ve sahte bildirimler'],
           ['https://www.ihbarweb.org.tr/','BTK İhbar Web','Zararlı ve dolandırıcılık amaçlı içerik bildirimleri']
@@ -2350,7 +2350,7 @@
           ['https://www.usom.gov.tr/','USOM','Zararlı yazılım bildirimleri ve teknik uyarılar'],
           ['https://support.microsoft.com/tr-tr/windows','Microsoft Windows Desteği','Windows Güvenliği ve Microsoft Defender Çevrimdışı tarama'],
           ['https://support.apple.com/tr-tr','Apple Destek','iPhone ve Mac güvenlik desteği'],
-          ['https://ihbar.egm.gov.tr/','EGM Online İhbar','Bilişim suçları ihbar ve başvuru bilgilendirmesi']]
+          ['https://ihbar.ng112.gov.tr/','EGM Online İhbar','Bilişim suçları ihbar ve başvuru bilgilendirmesi']]
       }),
 
       'kimlik-kullanim': () => article({
@@ -2388,7 +2388,7 @@
         </nav>
 
         <section class="law-block" id="acil-kolluk"><h2>1. Acil durum, kolluk ve siber ihbar kanalları</h2><p>Suç unsuru, tehdit, şantaj, dolandırıcılık, siber saldırı veya yasa dışı içerik durumlarında başvurabileceğiniz resmî kanallar.</p>
-          <a class="law-entry" href="https://ihbar.egm.gov.tr/" target="_blank" rel="noopener noreferrer"><div><strong>Emniyet Genel Müdürlüğü — Online İhbar (ihbar.egm.gov.tr)</strong><span>Acil durumlarda <strong>112</strong>’yi arayın; resmî şikâyet ve suç duyuruları için en yakın Polis/Jandarma birimine veya Cumhuriyet Başsavcılığına başvurun.</span></div><span class="entry-arrow" aria-hidden="true">↗</span></a>
+          <a class="law-entry" href="https://ihbar.ng112.gov.tr/" target="_blank" rel="noopener noreferrer"><div><strong>Emniyet Genel Müdürlüğü — Online İhbar (ihbar.ng112.gov.tr)</strong><span>Acil durumlarda <strong>112</strong>’yi arayın; resmî şikâyet ve suç duyuruları için en yakın Polis/Jandarma birimine veya Cumhuriyet Başsavcılığına başvurun.</span></div><span class="entry-arrow" aria-hidden="true">↗</span></a>
           <a class="law-entry" href="https://www.siberguvenlik.gov.tr/" target="_blank" rel="noopener noreferrer"><div><strong>T.C. Cumhurbaşkanlığı Siber Güvenlik Başkanlığı</strong><span>7545 sayılı Siber Güvenlik Kanunu kapsamındaki ulusal düzenlemeler, kurumsal SOME koordinasyonu ve siber güvenlik bildirimleri.</span></div><span class="entry-arrow" aria-hidden="true">↗</span></a>
           <a class="law-entry" href="https://www.usom.gov.tr/ihbar" target="_blank" rel="noopener noreferrer"><div><strong>USOM — Ulusal Siber Olaylara Müdahale Merkezi</strong><span>Oltalama (phishing) siteleri, zararlı bağlantılar, sahte banka/kurum sayfaları ve kurumsal siber olay bildirimleri.</span></div><span class="entry-arrow" aria-hidden="true">↗</span></a>
           <a class="law-entry" href="https://www.ihbarweb.org.tr/" target="_blank" rel="noopener noreferrer"><div><strong>BTK İnternet Bilgi İhbar Merkezi (İhbar Web)</strong><span>5651 sayılı Kanun kapsamında çocuk istismarı, müstehcenlik, yasa dışı bahis ve benzeri suç unsuru içeriklerin ihbarı.</span></div><span class="entry-arrow" aria-hidden="true">↗</span></a>
@@ -2502,7 +2502,7 @@
           ['https://accounts.google.com/signin/recovery','Google Hesap Kurtarma','Google ve YouTube hesapları için resmî kurtarma adımı'],
           ['https://support.google.com/youtube/?hl=tr','YouTube Yardım Merkezi','Ele geçirilen YouTube kanalı bildirim süreci'],
           ['https://www.facebook.com/help/','Meta Yardım Merkezi','Facebook, Instagram ve WhatsApp hesap kurtarma'],
-          ['https://ihbar.egm.gov.tr/','EGM Online İhbar','Hesap ele geçirme sonrası adli ihbar bilgilendirmesi'],
+          ['https://ihbar.ng112.gov.tr/','EGM Online İhbar','Hesap ele geçirme sonrası adli ihbar bilgilendirmesi'],
           ['https://www.turkiye.gov.tr/','e-Devlet Kapısı','Resmî kurum ve adli sorgulama hizmetleri']
         ]
       }),
@@ -2527,7 +2527,7 @@
         ],
         expert:'Yüksek tutarlı dolandırıcılık, ticari sahte fatura/IBAN değişikliği (BEC) veya banka sorumluluğu/itiraz süreçlerinde hem Cumhuriyet Başsavcılığına suç duyurusunda bulunun hem de hak kaybı yaşamamak için bir avukattan hukuki destek alın.',
         sources:[
-          ['https://ihbar.egm.gov.tr/','EGM Online İhbar','Bilişim yoluyla dolandırıcılık ihbar ve adli başvuru yönlendirmesi'],
+          ['https://ihbar.ng112.gov.tr/','EGM Online İhbar','Bilişim yoluyla dolandırıcılık ihbar ve adli başvuru yönlendirmesi'],
           ['https://www.bddk.org.tr/','BDDK','Bankacılık ve ödeme kuruluşu uyuşmazlık bilgilendirmeleri'],
           ['https://www.tbb.org.tr/','Türkiye Bankalar Birliği','Bireysel Müşteri Hakem Heyeti ve bankacılık uyarıları'],
           ['https://tuketicisikayeti.ticaret.gov.tr/','Ticaret Bakanlığı TÜBİS','Tüketici Hakem Heyeti elektronik başvuru portalı'],
@@ -2693,7 +2693,7 @@
         'Tüketicilere veya alıcılara pazarlama amaçlı SMS, sesli arama ve e-posta gönderilebilmesi için kural olarak önceden onay alınması ve ret hakkının kolayca sunulması gerekir; bu onay ve ret kayıtları İleti Yönetim Sistemi (İYS) üzerinden yönetilir.',
         'E-ticaret faaliyetinde bulunan gerçek ve tüzel kişilerin Ticaret Bakanlığı Elektronik Ticaret Bilgi Sistemi’ne (ETBİS) kayıt ve bildirim yükümlülükleri ile sitelerinde bulundurmaları gereken tanıtıcı bilgiler bu mevzuat kapsamında incelenir.',
         'Vatandaşlar istenmeyen ticari iletileri `vatandas.iys.org.tr` üzerinden reddedebilir; ihlal iddialarını Ticaret Bakanlığı’nın ilgili şikâyet kanallarına iletebilir.'
-      ],'https://www.mevzuat.gov.tr/','Ticaret Bakanlığı ETBİS: https://www.eticaret.gov.tr/'),
+      ],'https://www.mevzuat.gov.tr/','Ticaret Bakanlığı ETBİS: https://etbis.ticaret.gov.tr/'),
 
       'kanun-eimza': () => lawDetail('5070 sayılı Elektronik İmza Kanunu ve 5809 sayılı Elektronik Haberleşme Kanunu','Güvenli elektronik imzanın hukuki geçerliliğini, sertifika hizmet sağlayıcılarını (5070) ile haberleşmenin gizliliği, abone güvenliği, IMEI ve şebeke güvenliği kurallarını (5809) kapsar.',[
         '5070 sayılı Kanun uyarınca güvenli elektronik imza elle atılan imza ile aynı hukuki sonucu doğurur; e-imza ve mali mühür cihazı/PIN güvenliği imza sahibinin sorumluluğundadır ve kayıp/ele geçirilme şüphesinde derhal iptal ettirilmelidir.',
@@ -2728,7 +2728,7 @@
         sources:[
           ['https://www.kvkk.gov.tr/','KVKK','Kamera ile izleme rehberi ve aydınlatma yükümlülüğü'],
           ['https://www.btk.gov.tr/','BTK','5651 sayılı Kanun toplu kullanım sağlayıcı düzenlemeleri'],
-          ['https://www.eticaret.gov.tr/','ETBİS – Ticaret Bakanlığı','Elektronik ticaret kayıt ve bilgilendirme yükümlülükleri'],
+          ['https://etbis.ticaret.gov.tr/','ETBİS – Ticaret Bakanlığı','Elektronik ticaret kayıt ve bilgilendirme yükümlülükleri'],
           ['https://iys.org.tr/','İleti Yönetim Sistemi (İYS)','İşletmeler için ticari elektronik ileti izin yönetimi']
         ]
       }),
@@ -2801,8 +2801,8 @@
         brief:'Dijital dünyadaki alışveriş, reklam, SMS onayı, mobil bankacılık ve yatırım işlemleri farklı düzenleyici kurumların görev alanına girer. Doğru kuruma başvurmak sorunların çözümünü hızlandırır.',
         who:'Çevrimiçi alışveriş yapan tüketiciler, e-ticaret işletmeleri, istenmeyen SMS/arama alan vatandaşlar, banka/ödeme uygulaması kullanıcıları ve yatırım/kripto dolandırıcılığıyla karşılaşanlar.',
         scope:'Ticaret Bakanlığı (ETBİS site doğrulama, İYS ticari ileti yönetimi, TÜBİS Tüketici Hakem Heyeti başvurusu), BDDK (bankalar ve finansal tüketiciler), TCMB (ödeme ve elektronik para kuruluşları) ve SPK (izinsiz forex/kripto/sermaye piyasası bildirimleri).',
-        usage:'Alışveriş sitesini işlem öncesi `eticaret.gov.tr` üzerinden sorgulayın; mesafeli satış uyuşmazlıklarında `tuketicisikayeti.ticaret.gov.tr`, izinsiz yatırım tuzaklarında `spk.gov.tr` ve savcılık kanallarını kullanın.',
-        sources:[['https://www.eticaret.gov.tr/','ETBİS – Ticaret Bakanlığı','Kayıtlı e-ticaret sitelerini sorgulama'],['https://tuketicisikayeti.ticaret.gov.tr/','TÜBİS – Tüketici Bilgi Sistemi','Tüketici Hakem Heyeti başvurusu'],['https://www.bddk.org.tr/','BDDK','Bankacılık düzenleme ve şikâyet kanalları'],['https://www.tcmb.gov.tr/','TCMB','Ödeme ve elektronik para kuruluşları listesi'],['https://spk.gov.tr/','SPK','İzinsiz yatırım ve kripto bildirimleri']]
+        usage:'Alışveriş sitesini işlem öncesi `etbis.ticaret.gov.tr` üzerinden sorgulayın; mesafeli satış uyuşmazlıklarında `tuketicisikayeti.ticaret.gov.tr`, izinsiz yatırım tuzaklarında `spk.gov.tr` ve savcılık kanallarını kullanın.',
+        sources:[['https://etbis.ticaret.gov.tr/','ETBİS – Ticaret Bakanlığı','Kayıtlı e-ticaret sitelerini sorgulama'],['https://tuketicisikayeti.ticaret.gov.tr/','TÜBİS – Tüketici Bilgi Sistemi','Tüketici Hakem Heyeti başvurusu'],['https://www.bddk.org.tr/','BDDK','Bankacılık düzenleme ve şikâyet kanalları'],['https://www.tcmb.gov.tr/','TCMB','Ödeme ve elektronik para kuruluşları listesi'],['https://spk.gov.tr/','SPK','İzinsiz yatırım ve kripto bildirimleri']]
       }),
 
       'kurum-mevzuat': () => infoDetail({
@@ -2890,9 +2890,9 @@
         title:'Emniyet Genel Müdürlüğü — Online İhbar ve 112 Acil Başvuru', lead:'Bilişim suçları, çevrimiçi dolandırıcılık, hesap ele geçirme, tehdit, şantaj ve kimlik bilgilerinin kötüye kullanılması durumlarında resmî kolluk başvuru kanalları.', trail:['Mevzuat ve Resmî Kaynaklar','İhbar ve başvuru kanalları','EGM Online İhbar'],
         brief:'Emniyet Genel Müdürlüğü (EGM) ve Siber Suçlarla Mücadele birimleri; bilişim sistemleri aracılığıyla işlenen dolandırıcılık, yetkisiz erişim, şantaj, tehdit, kart kötüye kullanımı ve çocuğa yönelik çevrimiçi suçlarla ilgili adli süreçlerin kolluk ayağını yürütür.',
         who:'Hesabı çalınan, banka/IBAN/yatırım dolandırıcılığına maruz kalan, özel görüntü veya yapay zekâ (deepfake) ile şantaj/tehdit gören, kimlik bilgileri izinsiz kullanılan bireyler ve siber saldırıya uğrayan işletmeler.',
-        scope:'<code>ihbar.egm.gov.tr</code> üzerinden çevrimiçi suç ihbarı iletimi; acil tehlike, devam eden şantaj veya çocuk istismarı şüphesinde <strong>112 Acil Çağrı Merkezi</strong> ve resmî ceza soruşturması başlatılması için en yakın Polis/Jandarma birimi ile Cumhuriyet Başsavcılığı başvuruları.',
+        scope:'<code>ihbar.ng112.gov.tr</code> üzerinden çevrimiçi suç ihbarı iletimi; acil tehlike, devam eden şantaj veya çocuk istismarı şüphesinde <strong>112 Acil Çağrı Merkezi</strong> ve resmî ceza soruşturması başlatılması için en yakın Polis/Jandarma birimi ile Cumhuriyet Başsavcılığı başvuruları.',
         usage:'Çevrimiçi ihbar bilgi iletmeye yarar; ancak şahsi mağduriyetiniz varsa ve resmî soruşturma başlatılmasını istiyorsanız banka dekontları, IBAN, URL ve ekran görüntülerini silmeden en yakın kolluk birimine veya Cumhuriyet Başsavcılığına bizzat başvurun.',
-        sources:[['https://ihbar.egm.gov.tr/','EGM Online İhbar','Çevrimiçi ihbar ve siber suç bildirim sayfası'],['https://www.egm.gov.tr/','Emniyet Genel Müdürlüğü','Kurumsal bilgilendirmeler ve birimler']]
+        sources:[['https://ihbar.ng112.gov.tr/','EGM Online İhbar','Çevrimiçi ihbar ve siber suç bildirim sayfası'],['https://www.egm.gov.tr/','Emniyet Genel Müdürlüğü','Kurumsal bilgilendirmeler ve birimler']]
       }),
 
       'kurum-siberay': () => infoDetail({
@@ -2946,7 +2946,7 @@
         who:'Çevrimiçi ortamda tehdit, şantaj, zorbalık, istismar veya buluşma baskısına maruz kalan çocuklar ve gençler ile ebeveynler, öğretmenler ve duruma tanık olan tüm vatandaşlar.',
         scope:'Psikososyal destek yönlendirmesi, il müdürlükleri/sosyal hizmet birimleri aracılığıyla koruyucu ve önleyici tedbir süreçlerinin başlatılması ve gerektiğinde kolluk birimleriyle koordinasyon.',
         usage:'Doğrudan telefonla <strong>183</strong>’ü arayabilirsiniz; acil fiziki tehlike veya devam eden suç durumunda eş zamanlı olarak <strong>112</strong>’yi arayın ve dijital kanıtları silmeden koruyun.',
-        sources:[['https://www.aile.gov.tr/','T.C. Aile ve Sosyal Hizmetler Bakanlığı','ALO 183 ve sosyal hizmet bilgilendirmeleri'],['https://ihbar.egm.gov.tr/','EGM Online İhbar (Acil: 112)','Çevrimiçi istismar ve suç bildirimleri']]
+        sources:[['https://www.aile.gov.tr/','T.C. Aile ve Sosyal Hizmetler Bakanlığı','ALO 183 ve sosyal hizmet bilgilendirmeleri'],['https://ihbar.ng112.gov.tr/','EGM Online İhbar (Acil: 112)','Çevrimiçi istismar ve suç bildirimleri']]
       }),
 
       'kurum-nvi': () => infoDetail({
@@ -2982,7 +2982,7 @@
         who:'İstenmeyen reklam SMS’lerini, aramalarını ve e-postalarını durdurmak veya eski şirket onaylarını temizlemek isteyen vatandaşlar ile müşterilerine kampanya iletisi gönderen tüm işletmeler ve içerik üreticileri.',
         scope:'<strong>Vatandaşlar (<code>vatandas.iys.org.tr</code>):</strong> Telefon ve e-posta adreslerine tanımlı marka onaylarını görüntüleme ve ret hakkını kullanma.</p><p><strong>İşletmeler (<code>iys.org.tr</code>):</strong> Alıcı onaylarının yüklenmesi, ret bildirimlerinin otomatik işlenmesi ve yasal saklama uyumu.',
         usage:'Vatandaş olarak e-Devlet ile <code>vatandas.iys.org.tr</code> adresine girerek istemediğiniz markaların onayını kapatabilirsiniz; işletme olarak ise izinsiz toplu mesaj/e-posta göndermeden önce onaylarınızı İYS üzerinden yönetin.',
-        sources:[['https://vatandas.iys.org.tr/','İYS Vatandaş Girişi','Ticari SMS, arama ve e-posta onaylarını görüntüleme ve ret'],['https://iys.org.tr/','İleti Yönetim Sistemi (İYS)','İşletmeler ve hizmet sağlayıcılar için portal'],['https://www.eticaret.gov.tr/','Ticaret Bakanlığı ETBİS','Elektronik ticaret düzenleme bilgileri']]
+        sources:[['https://vatandas.iys.org.tr/','İYS Vatandaş Girişi','Ticari SMS, arama ve e-posta onaylarını görüntüleme ve ret'],['https://iys.org.tr/','İleti Yönetim Sistemi (İYS)','İşletmeler ve hizmet sağlayıcılar için portal'],['https://etbis.ticaret.gov.tr/','Ticaret Bakanlığı ETBİS','Elektronik ticaret düzenleme bilgileri']]
       }),
 
       'kurum-tbb-tkbb': () => infoDetail({
@@ -3008,8 +3008,8 @@
         brief:'Telif Hakları Genel Müdürlüğü, Türkiye’de fikir ve sanat eserlerinin (yazılım programları, videolar, müzikler, fotoğraflar, metinler ve tasarımlar dâhil) korunmasına ilişkin mevzuatı, kayıt-tescil ve bilgilendirme süreçlerini yürütür.',
         who:'Ürettiği içeriklerin izinsiz kopyalanmasıyla karşılaşan veya haksız telif iddiasına uğrayan içerik üreticileri, yayıncılar, yazılım geliştiriciler, açık kaynak üreticileri ve medya kuruluşları.',
         scope:'5846 sayılı Fikir ve Sanat Eserleri Kanunu çerçevesindeki mali ve manevi haklar, isteğe bağlı kayıt-tescil işlemleri, telif ihlallerinde hukuki başvuru yolları ve lisanslama bilgilendirmeleri.',
-        usage:'Ürettiğiniz özgün içerik ve müzik/stok varlıkların lisans ve üretim tarih kayıtlarını saklayın; eserlerinizin izinsiz kullanımı veya haksız telif uyuşmazlığı durumunda mevzuat bilgilendirmeleri için <code>telifhaklari.gov.tr</code> kaynağından ve hukuk uzmanından yararlanın.',
-        sources:[['https://www.telifhaklari.gov.tr/','Telif Hakları Genel Müdürlüğü','5846 sayılı Kanun, kayıt-tescil ve telif rehberleri'],['https://www.mevzuat.gov.tr/','Mevzuat Bilgi Sistemi','5846 sayılı Fikir ve Sanat Eserleri Kanunu']]
+        usage:'Ürettiğiniz özgün içerik ve müzik/stok varlıkların lisans ve üretim tarih kayıtlarını saklayın; eserlerinizin izinsiz kullanımı veya haksız telif uyuşmazlığı durumunda mevzuat bilgilendirmeleri için <code>telifhaklari.ktb.gov.tr</code> kaynağından ve hukuk uzmanından yararlanın.',
+        sources:[['https://telifhaklari.ktb.gov.tr/','Telif Hakları Genel Müdürlüğü','5846 sayılı Kanun, kayıt-tescil ve telif rehberleri'],['https://www.mevzuat.gov.tr/','Mevzuat Bilgi Sistemi','5846 sayılı Fikir ve Sanat Eserleri Kanunu']]
       }),
 
       'kurum-turkpatent': () => infoDetail({
@@ -3262,7 +3262,7 @@
           ['https://www.usom.gov.tr/','USOM','Sahte banka, kamu ve e-ticaret site bildirimleri'],
           ['https://www.bddk.org.tr/','BDDK','Kendisini kurum/banka personeli gibi tanıtanlara karşı uyarılar'],
           ['https://spk.gov.tr/','SPK','İzinsiz yatırım, forex ve kripto duyuruları'],
-          ['https://www.eticaret.gov.tr/','ETBİS – Ticaret Bakanlığı','Alışveriş sitelerinin resmî kayıt kontrolü']
+          ['https://etbis.ticaret.gov.tr/','ETBİS – Ticaret Bakanlığı','Alışveriş sitelerinin resmî kayıt kontrolü']
         ]
       }),
 
