@@ -6,7 +6,8 @@
 Bireyler, çalışanlar, içerik üreticileri ve kurumlar için sade, reklamsız ve açık kaynaklı Türkçe dijital güvenlik bilgilendirme ve yönlendirme rehberi.
 
 <!-- Aşağıdaki satırı silip aldığınız ekran görüntüsünü GitHub editörüne sürükleyip bırakın -->
-![Dijital Güvenlik Rehberi ekran görüntüsü](ekran-goruntusu.png)
+<img width="1163" height="979" alt="image" src="https://github.com/user-attachments/assets/4abb324f-eee0-4a2b-a51f-1c98b58ab7e5" />
+
 
 ---
 
