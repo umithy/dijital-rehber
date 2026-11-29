@@ -1,7 +1,7 @@
 # Dijital Güvenlik Rehberi
 
 > ### 🌐 Canlı Siteyi Aç
-> 👉 [**https://KULLANICI-ADINIZ.github.io/dijital-rehber/**](https://KULLANICI-ADINIZ.github.io/dijital-rehber/)
+> 👉 [**https://umithy.github.io/dijital-rehber/**](https://umithy.github.io/dijital-rehber/)
 
 Bireyler, çalışanlar, içerik üreticileri ve kurumlar için sade, reklamsız ve açık kaynaklı Türkçe dijital güvenlik bilgilendirme ve yönlendirme rehberi.
 
