@@ -571,7 +571,7 @@
         </section>
         <section class="secondary-panels" aria-label="Diğer bölümler">
           <a class="panel-link" href="#/mevzuat"><h3>${icon('scales', 20)} Mevzuat ve Resmî Kaynaklar</h3><p>Kanunlar · Yönetmelikler · Kurumlar · Teknik rehberler · Standartlar · Uzman desteği</p><span class="panel-action">Resmî kaynaklara ulaş →</span></a>
-          <a class="panel-link" href="#/guncel"><h3>${icon('globe', 20)} Güncel gelişmeler</h3><p>Siber güvenlik, yapay zekâ, açık kaynak ve yeni tehditlerle ilgili seçilmiş duyurular.</p><span class="panel-action">Güncel bölümü →</span></a>
+          <a class="panel-link" href="#/guncel"><h3>${icon('globe', 20)} Güncel duyurular</h3><p>Siber güvenlik, yapay zekâ, açık kaynak ve yeni tehditlerle ilgili seçilmiş duyurular.</p><span class="panel-action">Güncel bölümü →</span></a>
         </section>`,
 
       'kisisel': () => `${pageHead('Kişisel Güvenliğim', 'Telefon, bilgisayar, hesaplar, e-Devlet, bankacılık, sosyal medya, ev ağı ve kişisel veriler için günlük hayatta uygulanabilir güvenlik rehberleri.', ['Kişisel Güvenliğim'])}
@@ -3225,7 +3225,7 @@
         <div class="notice"><strong>Hizmet almadan önce mutlaka sorun:</strong> Hangi varlıklar kapsamda? Test aktif mi pasif mi? Üçüncü taraf/bulut izinleri ve yazılı test yetkisi alındı mı? Hangi kanıt ve rapor teslim edilecek, re-test dâhil mi? Test sırasında kesinti olursa durdurma prosedürü nedir? Sertifika veya akreditasyon iddiası hangi kapsamı kapsıyor ve 7545 sayılı Kanun şartlarıyla uyumlu mu?</div>
         <section class="article-section"><h2>Kuruluş ve yetkinlik kontrolü</h2><p>Hizmet sağlayıcının ticari unvanını, uzmanlıklarını, referanslarını, varsa akreditasyon ve yetki belgelerinin kapsamını doğrulayın. Sertifikayı veren kuruluşun ve akreditasyon kapsamının resmî kaydını kontrol edin.</p><ul class="source-list">${external('https://www.turkak.org.tr/','TÜRKAK','Akreditasyon bilgileri')}${external('https://www.tse.org.tr/','TSE','Standart ve uygunluk bilgileri')}${external('https://siberguvenlik.gov.tr/','Siber Güvenlik Başkanlığı','Mevzuat ve resmî duyurular')}</ul></section>`,
 
-      'guncel': () => `${pageHead('Güncel gelişmeler', 'Türkiye’deki resmî duyurular, yaygın dolandırıcılık yöntemleri, yazılım açıkları, yapay zekâ ve kuantum sonrası güvenlik için birincil izleme başlıkları.', ['Güncel'])}
+      'guncel': () => `${pageHead('Güncel duyurular', 'Türkiye’deki resmî duyurular, yaygın dolandırıcılık yöntemleri, yazılım açıkları, yapay zekâ ve kuantum sonrası güvenlik için birincil izleme başlıkları.', ['Güncel'])}
         <div class="notice">Bu platform statik yapıda çalıştığı için günlük haber akışı yayınlamaz; bunun yerine sürekli değişen gelişmeleri doğrudan yetkili kurumlardan ve birincil teknik kaynaklardan nasıl takip edeceğinizi gösterir.</div>
         <div class="content-grid">
           ${card('guncel-turkiye','Türkiye’den resmî duyurular ve mevzuat','Siber Güvenlik Başkanlığı, USOM, KVKK, BTK ve EGM SİBERAY tarafından yayımlanan duyuru ve kararlar.','Kaynakları gör')}
@@ -3533,7 +3533,7 @@
       ['Dijital adli inceleme ve olay müdahalesi (DFIR)','Olay sonrası kanıt koruma, bellek/disk imajı, kök neden analizi ve adli bilişim.','uzman-adli-olay','adli bilişim dfir olay müdahalesi kanıt inceleme zincirleme delil'],
 
       // Güncel
-      ['Güncel gelişmeler','Resmî duyurular, dolandırıcılık yöntemleri, güvenlik açıkları, AI ve kuantum izleme rehberi.','guncel','güncel duyuru tehdit takip birincil kaynak'],
+      ['Güncel duyurular','Resmî duyurular, dolandırıcılık yöntemleri, güvenlik açıkları, AI ve kuantum izleme rehberi.','guncel','güncel duyuru tehdit takip birincil kaynak'],
       ['Türkiye’den resmî duyurular ve mevzuat adımları','Siber Güvenlik Başkanlığı, USOM, KVKK, BTK ve EGM SİBERAY duyuruları.','guncel-turkiye','türkiye duyuru usom kvkk btk siberay 7545'],
       ['Güncel dolandırıcılık ve sosyal mühendislik yöntemleri','Sahte icra/HGS/kargo SMS’leri, deepfake yatırım tuzakları, QR ve sahte sponsorluk.','guncel-dolandiricilik','dolandırıcılık hgs icra kargo sms deepfake qr sahte sponsorluk siberay'],
       ['Güvenlik açıkları (CVE) ve yama önceliği','Kritik açıkların takibi, aktif istismar ve Microsoft/Apple/USOM bültenleri.','guncel-aciklar','güvenlik açığı cve yama msrc usom sıfırıncı gün'],
