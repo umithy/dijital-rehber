@@ -6,7 +6,7 @@
 Bireyler, çalışanlar, içerik üreticileri ve kurumlar için sade, reklamsız ve açık kaynaklı Türkçe dijital güvenlik bilgilendirme ve yönlendirme rehberi.
 
 <!-- Aşağıdaki satırı silip aldığınız ekran görüntüsünü GitHub editörüne sürükleyip bırakın -->
-<img width="1163" height="979" alt="image" src="https://github.com/user-attachments/assets/4abb324f-eee0-4a2b-a51f-1c98b58ab7e5" />
+<img width="1130" height="1028" alt="image" src="https://github.com/user-attachments/assets/c18d73da-c80a-4326-a18a-83686e85e860" />
 
 
 **Dijital Güvenlik Rehberi**; bireylerin, çalışanların, içerik üreticilerinin, yazılım geliştiricilerin ve her ölçekten işletmenin dijital dünyada karşılaştığı riskleri sade bir dille anlamasına, kendi kontrollerini yapmasına ve bir sorun yaşadığında Türkiye’deki doğru resmî başvuru kanallarına hızla ulaşmasına yardımcı olan ücretsiz ve açık kaynaklı bir bilgilendirme platformudur.
