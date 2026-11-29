@@ -1,6 +1,14 @@
 # Dijital Güvenlik Rehberi
 
+> ### 🌐 Canlı Siteyi Aç
+> 👉 [**https://KULLANICI-ADINIZ.github.io/dijital-rehber/**](https://KULLANICI-ADINIZ.github.io/dijital-rehber/)
+
 Bireyler, çalışanlar, içerik üreticileri ve kurumlar için sade, reklamsız ve açık kaynaklı Türkçe dijital güvenlik bilgilendirme ve yönlendirme rehberi.
+
+<!-- Aşağıdaki satırı silip aldığınız ekran görüntüsünü GitHub editörüne sürükleyip bırakın -->
+![Dijital Güvenlik Rehberi ekran görüntüsü](ekran-goruntusu.png)
+
+---
 
 ## Ne içerir?
 - **Kişisel Güvenliğim:** Parolalar/passkey/2FA, e-posta, oltalama, e-Devlet/hat güvenliği, bankacılık/ETBİS, telefon/bilgisayar, disk şifreleme, sosyal medya/mesajlaşma, ev ağı, çocuk/aile denetimleri ve 2. el cihaz devri.
@@ -13,7 +21,7 @@ Bireyler, çalışanlar, içerik üreticileri ve kurumlar için sade, reklamsız
 Proje tek bir `index.html` dosyasından oluşur; kurulum veya sunucu gerektirmez. `index.html` dosyasını bilgisayarınıza indirip çift tıklayarak internetsiz ortamda bile kullanabilirsiniz.
 
 ## Geri bildirim ve düzeltme bildirimleri
-Kırık bağlantıları, güncellenen resmî kurum adreslerini veya kaynak önerilerinizi deponun **Issues** bölümünden paylaşabilirsiniz. Lütfen bildirimlerde parola, PIN, API anahtarı veya kişisel belge paylaşmayın.
+Kırık bağlantıları, güncellenen resmî kurum adreslerini veya kaynak önerilerinizi deponun [**Issues**](https://github.com/KULLANICI-ADINIZ/dijital-rehber/issues) bölümünden paylaşabilirsiniz. Lütfen bildirimlerde parola, PIN, API anahtarı veya kişisel belge paylaşmayın.
 
 ## Sorumluluk sınırı
 Bu platform genel bilgilendirme ve yönlendirme amacı taşır; teknik güvenlik denetimi, sızma testi, hukuki danışmanlık veya güvenlik garantisi sunmaz.
